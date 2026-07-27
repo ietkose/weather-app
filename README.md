@@ -1,4 +1,4 @@
-# PyQt5 Weather App
+# Weather App
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![PyQt5](https://img.shields.io/badge/PyQt-5-41CD52?style=for-the-badge&logo=qt&logoColor=white)](https://pypi.org/project/PyQt5/)
@@ -108,3 +108,7 @@ python WeatherApp.py
 
 ### 🌪️ Lisans
 Bu proje MIT lisansı altında lisanslanmıştır.
+
+⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽⧽
+
+<img width="502" height="677" alt="Ekran görüntüsü 2026-07-27 125058" src="https://github.com/user-attachments/assets/20b757bf-4734-45ce-92d1-cf35fe18447b" />
